@@ -21,6 +21,7 @@ import kes from "../commands/soundpad/kes.js";
 import baba from "../commands/soundpad/baba.js";
 import polis from "../commands/soundpad/polis.js";
 import hain from "../commands/soundpad/hain.js";
+import yabure from "../commands/soundpad/yabure.js"
 export function loadCommands(client: ExtendedClient): void {
 
     const commands = [
@@ -44,7 +45,8 @@ export function loadCommands(client: ExtendedClient): void {
         kes,
         baba,
         polis,
-        hain
+        hain,
+        yabure
 
     ];
 

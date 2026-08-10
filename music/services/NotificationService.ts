@@ -325,6 +325,9 @@ public static help(): EmbedBuilder {
 
         > 🔊 **hain** | **hain**
         > SoundPad sesidir
+
+        > 🔊 **yabure** | **yabure**
+        > SoundPad sesidir
         
         `,
             inline: false
