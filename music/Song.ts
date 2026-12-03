@@ -4,4 +4,6 @@ export interface Song {
     duration: number;
     thumbnail: string;
     requestedBy?: string;
+    source?: "youtube" | "soundcloud";
+    fallbackQuery?: string;
 }
