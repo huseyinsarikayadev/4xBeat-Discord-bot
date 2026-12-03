@@ -10,7 +10,13 @@ export class GuildQueue {
     public currentSong: Song | null = null;
 
     private loop = false;
+    public toggleLoop(): boolean {
 
+        this.loop = !this.loop;
+
+        return this.loop;
+
+    }
     public player: Player;
     private disconnectTimer: NodeJS.Timeout | null = null;
 
