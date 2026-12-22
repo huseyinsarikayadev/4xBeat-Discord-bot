@@ -328,7 +328,9 @@ public static help(): EmbedBuilder {
 
         > 🔊 **yabure** | **yabure**
         > SoundPad sesidir
-        
+
+        > 🔊 **abila** | **abila**
+        > SoundPad sesidir
         `,
             inline: false
         },

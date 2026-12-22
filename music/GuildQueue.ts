@@ -17,6 +17,7 @@ export class GuildQueue {
         return this.loop;
 
     }
+    
     public player: Player;
     private disconnectTimer: NodeJS.Timeout | null = null;
 
